@@ -1,0 +1,22 @@
+{
+  "name": "tit_pdf_kit",
+  "version": "1.0.0",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "type": "module",
+  "repository": {
+    "url": "https://github.com/tittanmoy/tit_pdf_kit.git"
+  },
+  "scripts": {
+    "build": "tsup"
+  },
+  "keywords": [],
+  "author": "tittanmoy",
+  "license": "MIT",
+  "description": "",
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  }
+}
